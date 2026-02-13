@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Profil Kelas VII.6</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #0f2027, #203a43, #000000);
+    color: #f5f5f5;
+}
+
+header {
+    background: rgba(30,30,30,0.95);
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    margin: 0;
+}
+
+section {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.card {
+    background: rgba(31,31,31,0.95);
+    margin: 20px auto;
+    padding: 20px;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 6px;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* MENU BAWAH */
+nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #1e1e1e;
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 0;
+}
+
+nav button {
+    background: none;
+    border: none;
+    color: #4da6ff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+nav button:hover {
+    color: white;
+}
+
+footer {
+    margin-bottom: 60px;
+    text-align: center;
+    padding: 20px;
+    color: #4da6ff;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Profil Kelas VII.6</h1>
+<p>Belajar Jembatan Ilmu</p>
+</header>
+
+<!-- HOME -->
+<section id="home">
+<div class="card">
+<h2>Informasi Kelas</h2>
+<p>Jumlah Siswa: 41 Orang</p>
+</div>
+
+<div class="card">
+<h2>Wali Kelas</h2>
+<p>Henny Cahyani, S.Pd</p>
+</div>
+
+<div class="card">
+<h2>Struktur Organisasi</h2>
+<ul>
+<li><strong>Ketua Kelas:</strong> Arsyifa Ayu Nindya. I</li>
+<li><strong>Wakil Ketua Kelas:</strong> Arkha Aditya</li>
+<li><strong>Bendahara:</strong> Almalia Kinar Agustin</li>
+<li><strong>Keamanan:</strong> Debra Winata Jaya</li>
+<li><strong>Kebersihan:</strong> M. Yusuf Febriansyah</li>
+</ul>
+</div>
+</section>
+
+<!-- ALBUM -->
+<section id="album" style="display:none;">
+<div class="card">
+<h2>Album Foto</h2>
+<img src="fotokelas.jpg" alt="Foto Kelas">
+<p>Foto Bersama Kelas VII.6</p>
+</div>
+</section>
+
+<footer>
+@dhiwzx.code/VII.6
+</footer>
+
+<!-- MENU -->
+<nav>
+<button onclick="showHome()">Home</button>
+<button onclick="showAlbum()">Album</button>
+</nav>
+
+<script>
+function showHome() {
+    document.getElementById("home").style.display = "block";
+    document.getElementById("album").style.display = "none";
+}
+
+function showAlbum() {
+    document.getElementById("home").style.display = "none";
+    document.getElementById("album").style.display = "block";
+}
+</script>
+
+</body>
+</html>
